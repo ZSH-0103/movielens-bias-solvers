@@ -1,0 +1,17 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.2.6",
+  "scipy": "1.16.2",
+  "platform": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "tol": 1e-07,
+  "cap": 500,
+  "seeds": [
+    11,
+    23,
+    37
+  ],
+  "checksum": {
+    "100K": "50d2a982c66986937beb9ffb3aa76efe955bf3d5c6b761f4e3a7cd717c6a3229",
+    "1M": "a6898adb50b9ca05aa231689da44c217cb524e7ebd39d264c56e2832f2c54e20"
+  }
+}
